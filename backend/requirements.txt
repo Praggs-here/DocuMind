@@ -1,0 +1,12 @@
+fastapi>=0.115,<1
+uvicorn
+python-multipart
+pymupdf>=1.25
+python-docx>=1.1
+numpy
+scikit-learn
+rank-bm25
+psutil
+reportlab
+httpx
+pytest
